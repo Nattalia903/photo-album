@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorers - Travel Album</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="main-title">Explorers</div>
+            <div class="subtitle">BECOME A TRAVEL PRO IN ONE EASY LESSON</div>
+            <div class="more-articles">MORE ARTICLES</div>
+        </div>
+
+        <!-- Three column layout: Left Menu | Center Photos | Right Article -->
+        <div class="three-column-layout">
+            <!-- Left Side - Menu with Countries -->
+            <div class="left-menu">
+                <div class="menu-title">THREE WAYS TO GET TRAVEL DISCOUNTS</div>
+                <div class="country-menu">
+                    <!-- Thailand -->
+                    <div class="menu-item" data-country="Thailand">
+                        <div class="item-flag" style="background-image: url('https://i.pinimg.com/736x/5c/7f/54/5c7f54f5bc9dc20c0ad09d0f3ffbca76.jpg')"></div>
+                        <div class="item-info">
+                            <div class="item-name">Thailand</div>
+                            <div class="item-stats">24 articles • 1,234 photos</div>
+                        </div>
+                        <div class="item-arrow">→</div>
+                    </div>
+                    
+                    <!-- Norway -->
+                    <div class="menu-item" data-country="Norway">
+                        <div class="item-flag" style="background-image: url('https://i.pinimg.com/1200x/a7/a7/bf/a7a7bf08be6b22ace75ad0ea816b18e6.jpg')"></div>
+                        <div class="item-info">
+                            <div class="item-name">Norway</div>
+                            <div class="item-stats">18 articles • 956 photos</div>
+                        </div>
+                        <div class="item-arrow">→</div>
+                    </div>
+                    
+                    <!-- Canada -->
+                    <div class="menu-item" data-country="Canada">
+                        <div class="item-flag" style="background-image: url('https://i.pinimg.com/1200x/d4/22/4c/d4224c0591139c77136170eda8c8e127.jpg')"></div>
+                        <div class="item-info">
+                            <div class="item-name">Canada</div>
+                            <div class="item-stats">31 articles • 2,145 photos</div>
+                        </div>
+                        <div class="item-arrow">→</div>
+                    </div>
+                    
+                    <!-- Greece -->
+                    <div class="menu-item" data-country="Greece">
+                        <div class="item-flag" style="background-image: url('https://i.pinimg.com/736x/06/91/22/069122aa429b2fea39cd8a70ab0d860d.jpg')"></div>
+                        <div class="item-info">
+                            <div class="item-name">Greece</div>
+                            <div class="item-stats">27 articles • 1,876 photos</div>
+                        </div>
+                        <div class="item-arrow">→</div>
+                    </div>
+                    
+                    <!-- Italy -->
+                    <div class="menu-item" data-country="Italy">
+                        <div class="item-flag" style="background-image: url('https://i.pinimg.com/736x/b4/06/8c/b4068c63c5fa89d20029398512bc3aaa.jpg')"></div>
+                        <div class="item-info">
+                            <div class="item-name">Italy</div>
+                            <div class="item-stats">42 articles • 3,012 photos</div>
+                        </div>
+                        <div class="item-arrow">→</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Center - Photo Album -->
+            <div class="center-photos">
+                <div class="photo-album" id="photoAlbum">
+                    <div class="album-header">
+                        <div class="album-title" id="albumTitle">🇹🇭 Thailand</div>
+                        <div class="album-controls">
+                            <button class="control-btn" id="shuffleBtn">Shuffle</button>
+                            <button class="control-btn" id="sortBtn">Sort</button>
+                        </div>
+                    </div>
+                    
+                    <div class="album-navigation">
+                        <button class="nav-arrow prev-arrow" id="prevPhoto">←</button>
+                        <div class="photo-container" id="photoContainer">
+                            <img id="mainPhoto" src="" alt="Travel photo">
+                            <div class="photo-info" id="photoInfo"></div>
+                        </div>
+                        <button class="nav-arrow next-arrow" id="nextPhoto">→</button>
+                    </div>
+                    
+                    <div class="photo-thumbnails" id="thumbnailGrid">
+                        <!-- Thumbnails will be generated here -->
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Side - Featured Article -->
+            <div class="right-article">
+                <div class="article-header">
+                    <span class="article-label">Featured</span>
+                    <span class="article-author">Angela Laffanwick</span>
+                </div>
+                
+                <div class="featured-card">
+                    <div class="featured-image" style="background-image: url('https://images.unsplash.com/photo-1528892952291-009c663ce843?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&h=400&q=80')"></div>
+                    <div class="featured-content">
+                        <div class="featured-title">THREE WAYS TO GET TRAVEL DISCOUNTS</div>
+                        <div class="featured-location">in Costa Rica</div>
+                        <div class="featured-excerpt">
+                            Discover the best secrets to save money on your next adventure...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for enlarged photos -->
+    <div class="modal" id="photoModal">
+        <div class="modal-content">
+            <span class="modal-close" id="closeModal">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-caption" id="modalCaption"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
